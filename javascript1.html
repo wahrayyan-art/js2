@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Little Bean Cafe — Order</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="cafe-dark">
+    <header class="border-bottom border-secondary-subtle py-3">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+            <a class="navbar-brand fw-semibold text-light m-0" href="index.html">Little Bean Cafe</a>
+            <nav class="d-flex align-items-center gap-3">
+                <a class="nav-link p-0" href="index.html">Home</a>
+                <a class="nav-link p-0" href="about.html">About</a>
+                <a class="nav-link p-0" href="story.html">Our story</a>
+                <a class="nav-link p-0" href="menu.html">Menu</a>
+                <a class="nav-link p-0 active-link" href="order.html">Order</a>
+                <button id="themeToggle" type="button" class="btn btn-sm btn-outline-light">Day</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container py-5">
+        <div class="row g-4">
+            <div class="col-lg-3">
+                <p class="text-uppercase small tracking-label mb-0">Order</p>
+            </div>
+
+            <div class="col-lg-9">
+                <p id="greeting" class="small text-warning mb-1"></p>
+                <h1 class="fw-bold mb-3">Send us your order</h1>
+                <p class="small text-secondary-custom mb-4">
+                    <strong>How it works:</strong> 1. Fill in the form. 2. Press Send order. 3. Your email app opens
+                    with your order ready.
+                    Press send there and it reaches us. This page never stores what you type, and no payment is taken on
+                    this page.
+                </p>
+
+                <form id="form" class="col-lg-8 px-0" novalidate>
+                    <div class="form-group mb-3">
+                        <label for="name" class="form-label text-uppercase small">Name</label>
+                        <input type="text" class="form-control cafe-input" id="name" />
+                        <div class="invalid-feedback">Enter at least 2 letters.</div>
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <label for="email" class="form-label text-uppercase small">Email</label>
+                        <input type="email" class="form-control cafe-input" id="email" />
+                        <div class="invalid-feedback">Enter a valid email address.</div>
+                    </div>
+
+                    <div class="form-group mb-4">
+                        <label for="message" class="form-label text-uppercase small">Your order</label>
+                        <textarea class="form-control cafe-input" id="message" rows="3"></textarea>
+                        <div class="invalid-feedback">Write at least 10 characters, for example: 1 cappuccino and 1
+                            croissant.</div>
+                    </div>
+
+                    <button type="submit" class="btn cafe-btn px-4 py-2 fw-semibold">Send order</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="border-top border-secondary-subtle py-4 mt-5 text-center small text-secondary-custom">
+        <div class="container">
+            &copy; 2026 Little Bean Cafe. A pretend cafe built with HTML, CSS, Bootstrap and JavaScript.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

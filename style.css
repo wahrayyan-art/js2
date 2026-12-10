@@ -1,0 +1,80 @@
+body.cafe-dark {
+    background-color: #19100b;
+    color: #f5efe8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body.day-mode {
+    background-color: #fbf7f2;
+    color: #23160f;
+}
+
+main {
+    flex: 1;
+}
+
+.tracking-label {
+    letter-spacing: 0.12em;
+    color: #a8998d;
+}
+
+.text-secondary-custom {
+    color: #b8aba0;
+}
+
+body.day-mode .text-secondary-custom,
+body.day-mode .tracking-label {
+    color: #65564b;
+}
+
+.nav-link {
+    color: #d6c8bc;
+}
+
+.nav-link:hover,
+.nav-link.active-link {
+    color: #ffffff;
+    border-bottom: 2px solid #e3a87b;
+    padding-bottom: 2px !important;
+}
+
+body.day-mode .nav-link {
+    color: #4a392e;
+}
+
+body.day-mode .nav-link:hover,
+body.day-mode .nav-link.active-link {
+    color: #19100b;
+}
+
+.cafe-input {
+    background-color: #21150f;
+    border: 1px solid #47352b;
+    color: #f5efe8;
+}
+
+.cafe-input:focus {
+    background-color: #261811;
+    border-color: #e3a87b;
+    color: #ffffff;
+    box-shadow: none;
+}
+
+body.day-mode .cafe-input {
+    background-color: #ffffff;
+    border-color: #cbb9aa;
+    color: #23160f;
+}
+
+.cafe-btn {
+    background-color: #e3a87b;
+    color: #19100b;
+    border: none;
+}
+
+.cafe-btn:hover {
+    background-color: #d49464;
+    color: #19100b;
+}
